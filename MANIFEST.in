@@ -1,1 +1,2 @@
 exclude bioio_imageio/tests/**
+exclude scripts/**
